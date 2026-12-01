@@ -40,7 +40,7 @@ dev = [
     "syrupy>=6.1",
     "httpx2>=2.16",  # FastAPI's TestClient
     "lokki-server[postgresql,firestore]",  # tests run on every storage that's available
-    "ruff==0.17.4",
+    "ruff==0.17.6",
     "pyright==1.1.414",
 ]
 
