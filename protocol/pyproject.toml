@@ -20,7 +20,7 @@ build-backend = "uv_build"
 dev = [
     "pytest>=9.2",
     "httpx2>=2.16",  # the conformance tests talk HTTP to a server
-    "ruff==0.17.4",
+    "ruff==0.17.6",
     "pyright==1.1.414",
 ]
 
