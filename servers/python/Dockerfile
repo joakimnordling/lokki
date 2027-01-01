@@ -1,6 +1,6 @@
 # The sync server as a container, e.g. for Cloud Run: docker build -t lokki-server servers/python
 # Listens on $PORT (8080 on Cloud Run), and updates the database's tables when it starts.
-FROM ghcr.io/astral-sh/uv:0.13 AS uv
+FROM ghcr.io/astral-sh/uv:0.14 AS uv
 
 FROM python:3.15-slim AS build
 COPY --from=uv /uv /bin/uv
